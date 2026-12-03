@@ -1,23 +1,5 @@
 [
   {
-    "time": "2026-08-24T23:27:48.026573",
-    "college_idx": 0,
-    "spec_idx": 0,
-    "position": 25,
-    "total": 177,
-    "score": 5.0,
-    "error": null
-  },
-  {
-    "time": "2026-08-24T23:27:48.026573",
-    "college_idx": 0,
-    "spec_idx": 1,
-    "position": 30,
-    "total": 378,
-    "score": 5.0,
-    "error": null
-  },
-  {
     "time": "2026-08-24T23:50:56.960089",
     "college_idx": 0,
     "spec_idx": 0,
@@ -8992,6 +8974,24 @@
   },
   {
     "time": "2026-12-02T11:12:03.547979",
+    "college_idx": 0,
+    "spec_idx": 1,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://abitur.klgtu.ru/applicants-lists?campaign=ce"
+  },
+  {
+    "time": "2026-12-03T13:44:17.629915",
+    "college_idx": 0,
+    "spec_idx": 0,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://abitur.klgtu.ru/applicants-lists?campaign=ce"
+  },
+  {
+    "time": "2026-12-03T13:44:17.629915",
     "college_idx": 0,
     "spec_idx": 1,
     "position": null,
