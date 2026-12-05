@@ -1,23 +1,5 @@
 [
   {
-    "time": "2026-08-25T04:10:36.891948",
-    "college_idx": 0,
-    "spec_idx": 0,
-    "position": 25,
-    "total": 177,
-    "score": 5.0,
-    "error": null
-  },
-  {
-    "time": "2026-08-25T04:10:36.891948",
-    "college_idx": 0,
-    "spec_idx": 1,
-    "position": 30,
-    "total": 378,
-    "score": 5.0,
-    "error": null
-  },
-  {
     "time": "2026-08-25T05:07:19.756870",
     "college_idx": 0,
     "spec_idx": 0,
@@ -8998,5 +8980,23 @@
     "total": null,
     "score": null,
     "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://abitur.klgtu.ru/applicants"
+  },
+  {
+    "time": "2026-12-05T08:17:40.300977",
+    "college_idx": 0,
+    "spec_idx": 0,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://abitur.klgtu.ru/applicants-lists?campaign=ce"
+  },
+  {
+    "time": "2026-12-05T08:17:40.300977",
+    "college_idx": 0,
+    "spec_idx": 1,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://abitur.klgtu.ru/applicants-lists?campaign=ce"
   }
 ]
