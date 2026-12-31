@@ -1,23 +1,5 @@
 [
   {
-    "time": "2026-09-04T21:43:19.575720",
-    "college_idx": 0,
-    "spec_idx": 0,
-    "position": 25,
-    "total": 177,
-    "score": 5.0,
-    "error": null
-  },
-  {
-    "time": "2026-09-04T21:43:19.575720",
-    "college_idx": 0,
-    "spec_idx": 1,
-    "position": 30,
-    "total": 378,
-    "score": 5.0,
-    "error": null
-  },
-  {
     "time": "2026-09-04T23:52:30.406339",
     "college_idx": 0,
     "spec_idx": 0,
@@ -8998,5 +8980,23 @@
     "total": 378,
     "score": 5.0,
     "error": null
+  },
+  {
+    "time": "2026-12-31T12:03:35.787592",
+    "college_idx": 0,
+    "spec_idx": 0,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://abitur.klgtu.ru/applicants"
+  },
+  {
+    "time": "2026-12-31T12:03:35.787592",
+    "college_idx": 0,
+    "spec_idx": 1,
+    "position": null,
+    "total": null,
+    "score": null,
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://abitur.klgtu.ru/applicants"
   }
 ]
